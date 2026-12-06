@@ -1,0 +1,8 @@
+### Cadastrar marca
+POST http://localhost:8080/marcas
+
+Content-Type: application/json
+
+{
+  "nome": "Toyota"
+}
